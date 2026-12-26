@@ -2,7 +2,7 @@
 
 ## Fork workflow
 
-![Fork workflow and deployment](docs/diagrams/meshery_fork_workflow.png)
+<p align="center"><img src="docs/diagrams/meshery_fork_workflow.png" alt="Fork workflow and deployment" width="456"></p>
 
 <picture>
   <p style="text-align: center;">
