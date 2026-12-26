@@ -1,3 +1,9 @@
+> **Fork notice:** This repository is a fork of [meshery/meshery.io](https://github.com/meshery/meshery.io) kept for practice and contribution work. Upstream documentation and contribution guidelines apply.
+
+## Fork workflow
+
+![Fork workflow and deployment](docs/diagrams/meshery_fork_workflow.png)
+
 <picture>
   <p style="text-align: center;">
 <a href="https://meshery.io/">
@@ -40,7 +46,7 @@ For further information, refer to the [Meshery Docs](https://docs.meshery.io).
 
 <div>&nbsp;</div>
 
-## 💻Tech Stack
+## Tech Stack
 
 ![Javascript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![HTML](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -49,7 +55,7 @@ For further information, refer to the [Meshery Docs](https://docs.meshery.io).
 ## Join the Meshery community!
 
 <a name="community"></a>
-Our projects are community-built and welcome collaboration. 👍 Be sure to see the <a href="https://meshery.io/community/newcomers">Newcomers' Guide</a> for a tour of resources available to you and jump into our <a href="https://slack.meshery.io">Slack</a> to engage!
+Our projects are community-built and welcome collaboration.  Be sure to see the <a href="https://meshery.io/community/newcomers">Newcomers' Guide</a> for a tour of resources available to you and jump into our <a href="https://slack.meshery.io">Slack</a> to engage!
 
 <p style="clear:both;">
 <a href ="https://meshery.io/community"><img src="/assets/images/logos/meshmate-dark.svg" data-logo-for-dark="/assets/images/logos/meshmate-light.svg"
@@ -78,10 +84,10 @@ Find out more about the <a href="https://meshery.io/community">Meshery community
 <p>
 
 <p>
-✔️ <em><strong>Join</strong></em> any or all of the weekly meetings on the <a href="https://meshery.io/calendar">community calendar</a>.<br />
-✔️ <em><strong>Watch</strong></em> community <a href="https://www.youtube.com/@mesheryio?sub_confirmation=1">meeting recordings</a>.<br />
-✔️ <em><strong>Access</strong></em> the <b>Community Drive</b>-by completing a community <a href="https://meshery.io/newcomer">Member Form</a>.<br />
-✔️ <em><strong>Discuss</strong></em> in the <a href="https://discuss.meshery.io">Community Forum</a>.<br />
+ <em><strong>Join</strong></em> any or all of the weekly meetings on the <a href="https://meshery.io/calendar">community calendar</a>.<br />
+ <em><strong>Watch</strong></em> community <a href="https://www.youtube.com/@mesheryio?sub_confirmation=1">meeting recordings</a>.<br />
+ <em><strong>Access</strong></em> the <b>Community Drive</b>-by completing a community <a href="https://meshery.io/newcomer">Member Form</a>.<br />
+ <em><strong>Discuss</strong></em> in the <a href="https://discuss.meshery.io">Community Forum</a>.<br />
 </p>
 <p align="center">
 <i>Not sure where to start?</i> Grab an open issue with the <a href="https://github.com/issues?q=is%3Aopen%20is%3Aissue%20archived%3Afalse%20(org%3Ameshery%20OR%20org%3Aservice-mesh-performance%20OR%20org%3Aservice-mesh-patterns%20OR%20org%3Ameshery-extensions%20OR%20org%3Ablowhorn-ai)%20label%3A%22help%20wanted%22">help-wanted label</a>.
@@ -168,7 +174,7 @@ On Windows (such as when using Git Bash), `make` is not included by default and 
 ### Stargazers
 
 <p align="center">
-  <i>If you like Meshery, please <a href="https://github.com/meshery/meshery.io">★</a> star this repository to show your support! 🤩</i>
+  <i>If you like Meshery, please <a href="https://github.com/meshery/meshery.io"></a> star this repository to show your support! </i>
  <br />
 <a href="https://github.com/meshery/meshery.io">
  <img align="center" src="https://star-history.dera.page/svg?repos=meshery/meshery.io&type=Date" />
@@ -178,4 +184,4 @@ On Windows (such as when using Git Bash), `make` is not included by default and 
 
 This repository and site are available as open source under the terms of the [Apache 2.0 License](https://opensource.org/licenses/Apache-2.0).
 
-[🔼Back to top](#mesheryio)
+[Back to top](#mesheryio)
